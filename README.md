@@ -12,7 +12,7 @@
 
 ## 一分钟了解 LAH
 
-https://github.com/user-attachments/assets/2368e6aa-8e4a-4ae7-8c37-52c60df83d4b
+https://github.com/user-attachments/assets/27ede6cf-437b-45ec-8dd9-7470e2fa1667
 
 > 上面是 59 秒精简短片，展示切换模型不断上下文、Swarm 多 AI 分工验收、侧边浏览器圈选改网页和失控防护。安装后首次打开，或随时在左下角 **菜单 → 帮助 → 新手教程** 里，可以观看完整的 2 分 44 秒介绍视频。
 
