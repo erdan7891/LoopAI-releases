@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/27ede6cf-437b-45ec-8dd9-7470e2fa1667
 
 ## 下载与安装
 
-**最新版（v1.1.0）直接下载**：[点击下载 LoopAI-Setup-1.1.0.exe（Windows 64 位，219 MB）](https://github.com/erdan7891/LoopAI-releases/releases/download/v1.1.0/LoopAI-Setup-1.1.0.exe)
+**最新版（v1.1.1）直接下载**：[点击下载 LoopAI-Setup-1.1.1.exe（Windows 64 位，219 MB）](https://github.com/erdan7891/LoopAI-releases/releases/download/v1.1.1/LoopAI-Setup-1.1.1.exe)
 
 如果想看更新记录或历史版本，可打开 [最新版本页面](https://github.com/erdan7891/LoopAI-releases/releases/latest)（往下翻到页面底部的 **Assets**，点 `LoopAI-Setup-x.y.z.exe` 下载；**不要**下载 `Source code`）。
 
